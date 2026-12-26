@@ -17,3 +17,19 @@ I have used inkscape to get vectore of image and made the edgecut outline of my 
 The shape i have selected for my pcb keychain .
 
 **Total time spent: 45min**
+
+
+# December 27: selected parts and completed schematic
+
+so toady I have selected all the components that i want to use in pcb.
+
+And added all the componets footprint in the schematic editor and wired it all and completed the schematic .
+
+and also run the erc and perfectly there was no error everthing was fine .
+
+![schematic](/assets/schematic.png)
+
+
+schematic img.
+
+**Total time spent: ~2.5min**
