@@ -32,4 +32,24 @@ and also run the erc and perfectly there was no error everthing was fine .
 
 schematic img.
 
-**Total time spent: ~2.5min**
+**Total time spent: ~2.5 hours**
+
+
+# December 27-28: completed the routing and beautyfied the board
+
+so today i have completed the routing .
+
+and placed all the missing 3d componets in the pcb .
+
+added some cool breaking bad charactors silkcream on the board .
+
+and also run the drc and everythig was fine some warning was there but that can be ignored normally  .
+
+![routing](/assets/routing.png)
+![frontboard](/assets/fboard.png)
+![backboard](/assets/bboard.png)
+
+
+
+
+**Total time spent: ~5.5 hours**
