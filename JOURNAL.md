@@ -53,3 +53,20 @@ and also run the drc and everythig was fine some warning was there but that can 
 
 
 **Total time spent: ~5.5 hours**
+
+
+# December 29 (morning): exported the gerber file and made a poster 
+
+so today after poslishing the pcb 
+
+i exported the gerber file and placed it into new folder pporduction
+
+and also made a cool looking poster for my pcb in canva
+
+gerber location : `production/gerber.zip`
+
+![poster](/assets/heisenberg-poster.png)
+
+
+
+**Total time spent:  30 mins**
