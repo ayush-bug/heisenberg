@@ -70,3 +70,15 @@ gerber location : `production/gerber.zip`
 
 
 **Total time spent:  30 mins**
+
+# December 29 (night) : completed firmware and every thing is done
+
+so i have completed the firmware part using chatgpt 
+
+on platfrom io and and the compiled elf file. 
+
+by this, the project is finally completed
+
+**NO time counted as Ai generated**
+
+**TOtal time spent : ~9.1 hours**
