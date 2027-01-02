@@ -531,7 +531,7 @@
       "netlist": "",
       "plot": "../production/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "pcb.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
