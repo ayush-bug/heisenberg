@@ -1,7 +1,7 @@
 Component,Specification,Quantity,Total(usd),Purchase Link
 Custom PCB,hesisenberg shape,5,$15,https://robu.in/
 led,everlight 1.5mm smd led,20,$0.5,https://robu.in/product/everlight-1-5mm-red-smd-led-pack-of-10/
-Resistor,100k ohm,20,$0.5,https://robu.in/product/rc0603jr-07330rl-yageo-res-thick-film-0603-330-ohm-5-0-1w1-10w-%c2%b1100ppm-c-pad-smd-t-r/
+Resistor,330 ohm,20,$0.5,https://robu.in/product/rc0603jr-07330rl-yageo-res-thick-film-0603-330-ohm-5-0-1w1-10w-%c2%b1100ppm-c-pad-smd-t-r/
 slide switch,switch,5,$1,https://robu.in/product/1-month-warranty-255/
 push switch,switch,5,$1,https://robu.in/product/6x6x5-tactile-push-button-switch/
 xiao esp32s3,esp32s3,1,$27,https://www.amazon.in/dp/B0BYSB66S5?ref=clp_hp_h_pc
